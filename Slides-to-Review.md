@@ -24,7 +24,7 @@ Review these slide numbers from SG - Fritz Lim C# Essential Training v1:
     - 118
         - https://www.google.com/search?q=c%23+dictionary
             - https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2?view=net-6.0
-
+    - 119
 ****
 
 #### c# string formatting
