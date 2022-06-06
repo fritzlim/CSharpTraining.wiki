@@ -4,4 +4,6 @@ Review these slide numbers from SG - Fritz Lim C# Essential Training v1:
     - 69, 70
 - Switch-Case
     - 79
+        - https://www.google.com/search?q=c%23+datetime+get+day+of+week
+            - https://docs.microsoft.com/en-us/dotnet/api/system.datetime.dayofweek?view=net-6.0
 
