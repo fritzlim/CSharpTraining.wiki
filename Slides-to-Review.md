@@ -25,6 +25,11 @@ Review these slide numbers from SG - Fritz Lim C# Essential Training v1:
         - https://www.google.com/search?q=c%23+dictionary
             - https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2?view=net-6.0
     - 119
+- Visual Programming and Event Handling (Windows Forms)
+    - 160
+        - https://www.google.com/search?q=windows+forms
+            - **https://docs.microsoft.com/en-us/dotnet/desktop/winforms/get-started/create-app-visual-studio?view=netdesktop-6.0**
+            - https://docs.microsoft.com/en-us/dotnet/desktop/winforms/controls/how-to-add-to-a-form?view=netdesktop-6.0
 ****
 
 #### c# string formatting
