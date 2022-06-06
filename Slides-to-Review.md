@@ -8,5 +8,15 @@ Review these slide numbers from SG - Fritz Lim C# Essential Training v1:
             - https://docs.microsoft.com/en-us/dotnet/api/system.datetime.dayofweek?view=net-6.0
         - https://www.google.com/search?q=c%23+switch
             - https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements
+- Handling Exceptions With try/catch
+    - 105
+        - https://www.google.com/search?q=c%23+exception&rlz=1C5CHFA_enSG982SG983&oq=c%23+exception
+            - https://docs.microsoft.com/en-us/dotnet/api/system.exception?view=net-6.0
+****
 
+#### c# string formatting
+- https://www.google.com/search?q=c%23+string+formatting
+    - https://docs.microsoft.com/en-us/dotnet/api/system.string.format?view=net-6.0#get-started-with-the-stringformat-method
+    - https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated
+****
 
