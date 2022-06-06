@@ -38,3 +38,8 @@ Review these slide numbers from SG - Fritz Lim C# Essential Training v1:
     - https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated
 ****
 
+#### c# verbatim string
+- https://www.google.com/search?q=c%23+verbatim+string
+    - https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/verbatim
+****
+
