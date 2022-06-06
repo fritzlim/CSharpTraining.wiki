@@ -12,6 +12,14 @@ Review these slide numbers from SG - Fritz Lim C# Essential Training v1:
     - 105
         - https://www.google.com/search?q=c%23+exception&rlz=1C5CHFA_enSG982SG983&oq=c%23+exception
             - https://docs.microsoft.com/en-us/dotnet/api/system.exception?view=net-6.0
+- Multidimensional Arrays
+    - 111
+- Managing ordered data with lists
+    - 114
+    - 115
+        - https://www.google.com/search?q=c%23+lists
+            - https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-6.0
+    - 116
 ****
 
 #### c# string formatting
