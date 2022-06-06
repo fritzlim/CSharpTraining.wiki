@@ -20,6 +20,11 @@ Review these slide numbers from SG - Fritz Lim C# Essential Training v1:
         - https://www.google.com/search?q=c%23+lists
             - https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-6.0
     - 116
+- Managing unordered data with dictionaries
+    - 118
+        - https://www.google.com/search?q=c%23+dictionary
+            - https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2?view=net-6.0
+
 ****
 
 #### c# string formatting
